@@ -1,0 +1,220 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.error {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+
+.overlay-icon:hover {
+    color: red;
+}
+
+.overlay-nav :hover {
+    color: red;
+}
+
+.lablel-h:hover label {
+    color: red;
+}
+
+.btn-hover:hover button {
+    background-color: red !important;
+}
+
+.num-h:hover span {
+    color: red !important;
+}
+
+.page-h:hover {
+    border-color: black !important;
+}
+
+.color-num:hover {
+    color: red !important;
+}
+
+.text-hover:hover p {
+    color: red;
+}
+
+.h-scroll {
+    height: 200px !important;
+}
+
+.btn-hover-dark:hover {
+    background-color: white !important;
+    border: 1px solid black !important;
+}
+
+.h-scroll {
+    height: 1000%;
+}
+
+.card-h ul {
+    display: none;
+}
+
+.card-h:hover ul {
+    display: block;
+}
+
+.w-150p {
+    width: 150px;
+}
+
+.w-150 {
+    width: 122%;
+}
+
+.m-70 {
+    margin-right: 70%;
+}
+
+.bg-body-secondary:hover {
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-hover:hover {
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.477);
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+}
+
+.card-hover-2:hover {
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.477);
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+}
+
+.d-none1 {
+    display: none;
+}
+
+.d-h:hover .d-none1 {
+    display: flex;
+}
+
+.d-none1:hover button {
+    background-color: #000000 !important;
+    color: white;
+}
+
+.tra-se {
+    transition: 1s;
+}
+
+.img-h {
+    height: 584px;
+    object-fit: cover;
+}
+
+
+.text-h :hover {
+    color: black;
+}
+
+.col:hover .img-h-arrow {
+    display: flex !important;
+    background-color: rgba(0, 0, 0, 0.236);
+    width: 65%;
+    height: 55%;
+    border-radius: 50%;
+    top: 6%;
+    left: 18%;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-c-h {
+    height: 425px;
+    border-radius: 5px;
+}
+
+.p-absolute {
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.img-h-s {
+    height: 586px;
+}
+
+.img-bac {
+    background-color: rgb(240, 240, 240);
+    background-size: 100%;
+}
+
+.owl-nav {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    display: none;
+}
+
+.owl-carousel:hover .owl-nav {
+    display: flex;
+}
+
+.bg-light:hover {
+    background-color: rgb(0, 0, 0) !important;
+    color: white !important;
+}
+
+.a-hover:hover span {
+    color: red !important;
+}
+
+.btn-hover:hover {
+    background-color: red !important;
+}
+
+.f-hover:hover a {
+    color: red !important;
+}
+
+.img-hover:hover {
+    border: 1px solid !important;
+    border-color: dark !important;
+}
+
+.swatch {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.color-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.count {
+    margin-left: auto;
+}
+
+.color-hover:hover span {
+    color: red;
+}
+
+
+.my-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #000000 #f1f1f1;
+}
+
+.bg-r:hover{
+    background-color: red !important;
+}
